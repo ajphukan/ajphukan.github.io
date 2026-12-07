@@ -2,10 +2,10 @@
 # (assets/css/theme.css, assets/js/theme.js, _layouts/profile.html, _includes/).
 # Plain text only. Quote any value that contains a colon.
 
-role: Python software engineer, backend and automation
+role: Python software engineer, backend and automation. 8+ years of experience.
 title_role: Python Software Engineer   # used in the browser tab title
 tagline: I build and support Python automation and backend systems for enterprise clients. Based in Assam, India (IST, UTC+5:30), looking for remote work.
-preview_description: Backend and automation engineer. Open to remote roles.
+preview_description: Backend and automation engineer with 8+ years of experience. Open to remote roles.
 
 links:
   - label: Resume (PDF)
