@@ -4,7 +4,7 @@ title: GeoProof GPS Camera Privacy Policy
 permalink: /geoproof/privacy/
 ---
 
-**Effective date:** 2026-09-18
+**Effective date:** 2026-12-08
 
 GeoProof GPS Camera ("GeoProof", "the app") is a camera app that stamps photos with the location
 and time they were taken. This policy explains what data the app collects, how it's used, and
@@ -13,10 +13,15 @@ what stays on your device versus what leaves it.
 ## Data the app collects
 
 **Photos.** When you take a photo, GeoProof saves a copy stamped with location/time information
-and preserves the original, unstamped copy privately on your device. Neither ever leaves your
-device except when you explicitly choose to Share a photo, export a Project as a ZIP file, or
-Share a Project's map — all of which use Android's own share sheet, so you control exactly where
-that copy goes.
+and preserves the original, unstamped copy privately on your device. GeoProof sends neither
+anywhere unless you explicitly choose to share a photo (stamped or original), export a Project as a
+ZIP file or PDF report, or share a Project's map — all of which use Android's own share sheet, so
+you control exactly where that copy goes. Stamped photos are saved in your device's photo storage,
+so a gallery app such as Google Photos may back them up according to its own settings.
+
+**Notes and name on photos.** You can add a note to a photo, and optionally a name or business to
+be printed on the stamp. These are typed by you and stored on your device. Notes are included in
+exports you create; the name or business becomes part of the stamped photos you take.
 
 **Location.** GeoProof uses your device's GPS/network location (via Android's location services)
 only while you're using the app, and only to record where a photo was taken. Location data is
@@ -38,6 +43,10 @@ providers, under their own privacy policies. GeoProof also occasionally checks t
 registry (registry.npmjs.org) for the latest version of that map library, which reveals only your
 IP address. Your photos and the photo details shown in map popups are built on your device and are
 never sent to these services. If you never open a Project map, none of these requests are made.
+
+**Android backup.** If Android backup is turned on, your phone may include GeoProof's settings,
+project lists and photo notes in the backup in your own Google account. Original photos are
+excluded. We cannot access this backup.
 
 **Advertising data.** GeoProof shows ads via Google AdMob. AdMob may collect device identifiers
 (such as the Android Advertising ID) and other information to serve and measure ads, per
@@ -62,22 +71,25 @@ deletion below happens instantly, entirely on your own device, the moment you ta
 
 **To delete an individual photo:** open it in GeoProof's History (or a Project) and choose
 Delete. This immediately and permanently removes both the stamped copy and its preserved original
-from your device — nothing is retained afterward, by GeoProof or anyone else.
+from your device, along with its note. GeoProof keeps nothing afterward. (An earlier Android
+backup in your Google account may still contain the note until that backup is replaced.)
 
 **To delete a Project:** open the Project and choose Delete project. This removes the project
 grouping only; its member photos are unaffected and remain in History (delete them individually,
 as above, if you want those gone too).
 
 **To delete everything at once:** uninstall GeoProof. This immediately removes all of the app's
-data from your device — every preserved original and every Project — with nothing left behind and
-nothing recoverable afterward (see the warning in the app's own Settings screen). Note that
+data from your device — every preserved original and every Project — and the preserved originals
+cannot be recovered afterward (see the warning in the app's own Settings screen). If Android backup
+was on, your Google account may still hold a backup of settings, project lists and notes; you can
+remove it in your Google account's backup settings. Note that
 already-stamped photos you can see in your device's Gallery/Photos app live in your device's
 general photo storage, not inside GeoProof itself, so you'll want to delete those separately
 (from your Gallery app) if you want them gone too.
 
 **What's kept, and by whom, after any of the above:** nothing, on GeoProof's side — there is no
-GeoProof server, so there is no copy anywhere for us to retain or delete on your behalf. The one
-exception is Google/AdMob's own advertising data (see "Advertising data" above), which is
+GeoProof server, so there is no copy for us to retain or delete on your behalf. Apart from your own
+Android backup described above, the one exception is Google/AdMob's own advertising data (see "Advertising data" above), which is
 collected and retained under Google's own privacy policy, not GeoProof's, and isn't affected by
 anything you delete within the app.
 
