@@ -58,7 +58,7 @@
         <div class="item">
           <h3>{{ p.name | escape }}</h3>
           <div class="meta">{{ p.meta | escape }}</div>
-          <p>{{ p.text | escape }}{% if p.link %} <a href="{% if p.link contains '://' %}{{ p.link }}{% else %}{{ p.link | relative_url }}{% endif %}">{{ p.link_label | default: "Link" | escape }}</a>{% endif %}</p>
+          <p>{{ p.text | escape }}{% if p.link %} <a href="{% if p.link contains '://' %}{{ p.link }}{% else %}{{ p.link | relative_url }}{% endif %}">{{ p.link_label | default: "Link" | escape }}</a>{% endif %}{% if p.store_link %} <a href="{{ p.store_link }}">Google Play</a>{% endif %}</p>
         </div>
         {% endfor %}
       </div>

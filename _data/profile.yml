@@ -49,10 +49,11 @@ experience:
 
 projects:
   - name: GeoProof GPS Camera
-    meta: Android, in closed testing
+    meta: Android, live on Google Play
     text: Camera app that turns every photo into a record of where and when it was captured, built for field work such as site inspections, property and damage documentation, surveys and deliveries.
     link_label: Privacy policy
     link: /geoproof/privacy/
+    store_link: https://play.google.com/store/apps/details?id=com.geoproof.evidence
   - name: PopOut
     meta: Android, in closed testing
     text: "Turns your phone into an instant-film camera: take a photo and watch it develop on screen with warm color, vignette, grain and a classic white print border."
