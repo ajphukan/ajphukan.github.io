@@ -55,7 +55,7 @@ projects:
     link: /geoproof/privacy/
     store_link: https://play.google.com/store/apps/details?id=com.geoproof.evidence
   - name: PopOut
-    meta: Android, in closed testing
+    meta: Android, live on Google Play
     text: "Turns your phone into an instant-film camera: take a photo and watch it develop on screen with warm color, vignette, grain and a classic white print border."
     link_label: Privacy policy
     link: /popout/privacy/
