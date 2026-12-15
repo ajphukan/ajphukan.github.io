@@ -4,16 +4,9 @@ title: PopOut Privacy Policy
 permalink: /popout/privacy/
 ---
 
-**Effective date:** 22-09-2026 (last updated 09-12-2026)
+**Effective date:** 22-09-2026 (last updated 15-12-2026)
 
-This document is written to be hosted at a public URL (see the front matter
-above — it's written as a GitHub Pages/Jekyll page, the same pattern used
-for GeoProof GPS Camera's privacy policy) and linked from PopOut's Google
-Play Store listing and Data Safety form — Play Console requires a live
-link, which this file is not by itself until it's pushed to a Pages repo.
-See `docs/STORE_LISTING.md` for that still-open step. The wording below
-describes PopOut's real behavior as implemented; it should be re-checked
-against the app whenever that behavior changes.
+<!-- Maintainer note (not shown on the page): this file is published at https://ajphukan.github.io/popout/privacy/ (copy it to the Pages repo as popout-privacy.md). It describes PopOut's real behaviour and must be re-checked against the app whenever that behaviour changes. -->
 
 PopOut ("the app") turns your phone into an instant-film camera. This
 policy explains what data the app collects, how it's used, and what stays
@@ -21,10 +14,11 @@ on your device versus what leaves it.
 
 ## Summary
 
-PopOut does not have accounts, does not use the internet, does not collect
-analytics, does not show ads, and does not track you. Every photo you take
-stays on your device unless you personally choose to share it or export a
-backup file — PopOut never uploads anything anywhere on its own.
+PopOut does not have accounts, does not need the internet for any of its
+features, does not collect analytics, does not show ads, and does not track
+you. Every photo you take stays on your device unless you personally choose
+to share it or export a backup file — PopOut never uploads anything
+anywhere on its own.
 
 ## Data the app collects
 
@@ -48,6 +42,12 @@ anywhere; it exists only to make the app work.
 
 **What is in your pictures (on-device).** The "Name what is in my prints" option in the Scrapbook's menu uses a small image-recognition model that is part of the app and runs entirely on your phone, with no internet. It stores a few plain words per print (such as "beach" or "dog") in the on-device database so the Scrapbook search can find the print. Nothing is sent anywhere. Animated GIFs and MP4 videos (for example for Instagram) are made on the phone in the same way, can be saved to your gallery (`Pictures/PopOut Canvas` and `Movies/PopOut Canvas`), and go only where you share them.
 
+**Faces in the camera and in your prints (on-device).** The optional smile shutter, and the stickers that sit on faces (such as glasses or a hat), use a small face-detection model that is part of the app. It finds where faces are, and whether they are smiling or have their eyes open, on your phone only. Nothing about a face is stored or sent anywhere, and PopOut does not identify anyone.
+
+**Settings (on-device).** Your choices, such as the theme, camera options, speed for GIFs and videos, and reminders, are kept in the app's settings on your phone.
+
+**Android's automatic backup.** If you have Android's own backup turned on, Android may copy some of PopOut's small files (such as your settings, and the backgrounds and stickers you added yourself) to your Google account, under Google's terms. PopOut excludes its photo database and your private negatives from that backup, so your photos and their details are not copied there.
+
 **Days the app was opened (on-device).** PopOut keeps, in its settings on your phone, a count of the different days you opened the app and the last day counted. It is used only to decide how much of a short message in the About screen is shown. It is not sent anywhere, is not part of a backup, and is gone when you delete the app's data.
 
 **Biometric confirmation.** If you use the optional Locked Album feature
@@ -61,12 +61,15 @@ Android.
 
 - No account creation or sign-in of any kind.
 - No cloud photo backup or sync — PopOut has no server to sync to.
-- No analytics, crash reporting, or usage tracking.
+- No analytics, crash reporting, or usage tracking inside PopOut. (If you have chosen to share usage and diagnostics data with Google on your phone, Google Play may show the developer anonymous crash reports; that is Google's feature, not something PopOut sends.)
 - No advertising, and no data shared with advertisers or any other third
   party.
 - No location access unless you turn on the optional setting "Remember where photos are taken" (off by default; see "Approximate place" below). When you import a photo, PopOut reads only the date it was taken; the photo's own location is never read or stored, and the original photo is never changed.
-- No internet access is used for anything described above — PopOut's
-  camera, editing, and scrapbook features all work fully offline.
+- PopOut's camera, editing, and scrapbook features all work fully offline.
+  PopOut's own code makes no network requests; the only network use is by
+  Google Play services, which may download an on-device model once (see
+  below), and by your browser or the Play Store when you open a link from
+  PopOut.
 - A backup file is encrypted with your passphrase and saved where you choose; if you tick "Include uncut originals" it also holds the full camera pictures. PopOut never uploads it.
 - When you delete a photo in PopOut, a private copy is kept inside the app
   for 30 days in "Recently deleted" so you can get it back, then it is removed
@@ -87,7 +90,7 @@ When you share a print (including the "on a table" pictures), PopOut hands
 the picture to Android's share sheet through a temporary file in its own
 cache; where it goes after that is up to the app you choose. A contact sheet
 PDF is saved only to the location you pick. "Rate" opens PopOut's page in
-the Play Store app, and "Send feedback" opens your own email app with a
+the Play Store app, "Privacy policy" in About opens this page in your browser, and "Send feedback" opens your own email app with a
 pre-addressed message — nothing is sent unless you send it, and PopOut adds
 nothing to it beyond the app version, phone model and Android version, which you can see and delete before sending.
 
@@ -133,6 +136,7 @@ on your behalf.
 | Storage (read/write, Android 9 and below only) | To save prints to, and read them back from, `Pictures/PopOut`. Not requested on Android 10+, which needs no permission for an app to manage its own gallery files. |
 | Notifications (Android 13+) | Only if you turn on the optional "Reminders" setting (off by default): a local reminder if you haven't taken a photo in a while and, if you also turn on "One print a day", an evening nudge on days with no print yet. Both are created on your device; nothing is sent over the network. |
 | Approximate location | Only if you turn on the optional "Remember where photos are taken" setting (off by default): to save roughly where each new photo was taken, to about a kilometre. PopOut never asks for precise location. |
+| Internet and network state | Listed in the app because Google's on-device ML Kit libraries include them, so Google Play services can download a model once. PopOut's own code makes no network requests. |
 | Biometric | Only used if you turn on the optional Locked Album feature — see "Biometric confirmation" above. |
 
 ## Children's privacy
